@@ -144,6 +144,18 @@ export function SiteFooter() {
           <div>© {new Date().getFullYear()} Every Body Moves. All rights reserved.</div>
           <div>Adaptive Movement · Community · Confidence</div>
         </div>
+
+        <p className="mt-4 text-center text-xs text-cream/60">
+          Site by{" "}
+          <a
+            href="https://elitecustomwebsites.com/"
+            target="_blank"
+            rel="noopener"
+            className="underline underline-offset-2 transition-colors hover:text-cream"
+          >
+            Elite Custom Websites
+          </a>
+        </p>
       </div>
     </footer>
   );
